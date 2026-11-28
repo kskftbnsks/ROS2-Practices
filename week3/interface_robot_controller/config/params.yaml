@@ -1,0 +1,9 @@
+fake_robot:
+  ros__parameters:
+    robot_name: "Robo-X1"
+    publish_rate: 2.0
+    battery_drain_per_sec: 1.0
+
+monitor:
+  ros__parameters:
+    low_battery_threshold: 25.0
